@@ -1,5 +1,9 @@
 # speckit-flow-autonomy
-Selects and executes the correct Spec Kit phase from user intent and workspace artifacts without requiring a mandatory orchestrator. Use when working with speckit constitution, specify, clarify, plan, tasks, analyze, checklist, implement, converge, or task-to-issue flows.
+```text
+  author: "Armando Serrano"
+  version: "1.5.1"
+```
+Selects and executes the correct Spec Kit phase from user intent and workspace artifacts without requiring a mandatory orchestrator. Use when working with speckit constitution, specify, clarify, plan, tasks, analyze, checklist, implement, or converge flows.
 ## Skill Installation Paths by Vendor
 To make `speckit-flow-autonomy` available to a supported AI development tool, place its skill files in the corresponding project, personal, or global skills directory listed below. Each vendor uses different directory conventions for discovering skills.
 This guide documents where supported AI development tools look for skills, organized by vendor and scope.
